@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Sarvesh1404/LeetCode/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Sarvesh1404/LeetCode/tree/master/0268-missing-number) |
+| [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Sarvesh1404/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Sarvesh1404/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0724-find-pivot-index](https://github.com/Sarvesh1404/LeetCode/tree/master/0724-find-pivot-index) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Sarvesh1404/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sarvesh1404/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Sarvesh1404/LeetCode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Sarvesh1404/LeetCode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/Sarvesh1404/LeetCode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Sarvesh1404/LeetCode/tree/master/1137-n-th-tribonacci-number) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Sarvesh1404/LeetCode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Sarvesh1404/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sarvesh1404/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/Sarvesh1404/LeetCode/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sarvesh1404/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sarvesh1404/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -474,5 +477,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sarvesh1404/LeetCode/tree/master/0075-sort-colors) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
 
