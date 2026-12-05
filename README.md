@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Sarvesh1404/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Sarvesh1404/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0407-trapping-rain-water-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0724-find-pivot-index](https://github.com/Sarvesh1404/LeetCode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Sarvesh1404/LeetCode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Sarvesh1404/LeetCode/tree/master/0739-daily-temperatures) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Sarvesh1404/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/Sarvesh1404/LeetCode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0407-trapping-rain-water-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/Sarvesh1404/LeetCode/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/Sarvesh1404/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Sarvesh1404/LeetCode/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sarvesh1404/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sarvesh1404/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Sarvesh1404/LeetCode/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/Sarvesh1404/LeetCode/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sarvesh1404/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sarvesh1404/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarvesh1404/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Sarvesh1404/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Sarvesh1404/LeetCode/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/Sarvesh1404/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Sarvesh1404/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
